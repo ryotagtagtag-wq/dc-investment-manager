@@ -1,0 +1,37 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "buildCommand": "pnpm run build",
+  "devCommand": "pnpm run dev",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "framework": "nuxt",
+  "regions": ["hnd"],
+  "env": {
+    "DATABASE_URL": "@dcim-database-url",
+    "REDIS_URL": "@dcim-redis-url",
+    "APP_USERNAME": "@dcim-app-username",
+    "APP_PASSWORD_HASH": "@dcim-app-password-hash",
+    "NUXT_SESSION_SECRET": "@dcim-session-secret",
+    "NODE_ENV": "production"
+  },
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "crons": []
+}
