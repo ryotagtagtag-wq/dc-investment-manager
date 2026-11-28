@@ -20,7 +20,7 @@ type MockEvent = {
   context: { params: Record<string, unknown> }
 }
 
-vi.mock('../server/middleware/auth.js', () => ({
+vi.mock('../server/utils/auth.js', () => ({
   requireAuth: vi.fn(async (event: MockEvent) => {
     const cookie = event.node.req.headers.cookie
     if (!cookie || !cookie.includes('dcim_session=')) {

@@ -1,6 +1,6 @@
 import { db } from '../utils/db.js'
 import { transactions } from '../utils/schema.js'
-import { requireAuth } from '../middleware/auth.js'
+import { requireAuth } from '../utils/auth.js'
 import { withDbErrorHandling } from '../utils/db-safe.js'
 
 type DbTransaction = typeof transactions.$inferSelect

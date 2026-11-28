@@ -1,6 +1,6 @@
 import { db } from '../../utils/db.js'
 import { investments } from '../../utils/schema.js'
-import { requireAuth } from '../../middleware/auth.js'
+import { requireAuth } from '../../utils/auth.js'
 import { validateCsrf } from '../../utils/csrf.js'
 import { readBody } from 'h3'
 import { investmentSchema, investmentIdSchema } from '../../../shared/schemas/index.js'

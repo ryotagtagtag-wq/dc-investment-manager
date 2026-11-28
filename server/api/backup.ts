@@ -1,5 +1,5 @@
 import { db } from '../utils/db.js'
-import { requireAuth } from '../middleware/auth.js'
+import { requireAuth } from '../utils/auth.js'
 import {
   transactions,
   categories,

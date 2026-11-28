@@ -18,7 +18,7 @@ vi.mock('../server/utils/db.js', () => ({
   }
 }))
 
-vi.mock('../server/middleware/auth.js', () => ({
+vi.mock('../server/utils/auth.js', () => ({
   requireAuth: vi.fn(async () => {})
 }))
 
