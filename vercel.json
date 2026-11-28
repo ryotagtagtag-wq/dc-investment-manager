@@ -4,16 +4,8 @@
   "buildCommand": "pnpm run build",
   "devCommand": "pnpm run dev",
   "installCommand": "pnpm install --frozen-lockfile",
-  "framework": "nuxt",
+  "framework": "nuxtjs",
   "regions": ["hnd"],
-  "env": {
-    "DATABASE_URL": "@dcim-database-url",
-    "REDIS_URL": "@dcim-redis-url",
-    "APP_USERNAME": "@dcim-app-username",
-    "APP_PASSWORD_HASH": "@dcim-app-password-hash",
-    "NUXT_SESSION_SECRET": "@dcim-session-secret",
-    "NODE_ENV": "production"
-  },
   "headers": [
     {
       "source": "/api/(.*)",
